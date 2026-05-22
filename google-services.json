@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "532382345387",
+    "firebase_url": "https://rn-yg-application-ma.firebaseio.com",
+    "project_id": "rn-yg-application-ma",
+    "storage_bucket": "rn-yg-application-ma.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532382345387:android:4649dd5310aff6ea",
+        "android_client_info": {
+          "package_name": "com.yushintechnologies.ygapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "532382345387-n3cu8gv214oitqaujoo9a8h1stemr4j0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSpqqFRyikxSmLG-kki7u43HvTxE6yfbY"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

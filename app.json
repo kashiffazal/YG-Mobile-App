@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Yushin Godown Application",
+    "slug": "YG-App",
+    "privacy": "public",
+    "sdkVersion": "32.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "notification": {
+      "icon": "./assets/icon.png"
+    },
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#f5f5f5"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.yushintechnologies.ygapp",
+      "googleServicesFile": "./google-services.json"
+    },
+    "description": "This application is just for warehouse in/out weight solution."
+  }
+}
